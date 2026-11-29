@@ -2,7 +2,7 @@
 %global shortcommit %(echo %{commit} | cut -c1-7)
 %global snapdate 20260924
 %global debug_package %{nil}
-%global kver 7.3.4-300.fc45.x86_64
+%global kver 7.3.6-300.fc45.x86_64
 %{!?kver:%global kver %(uname -r)}
 
 Name:           aic8800d80
